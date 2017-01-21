@@ -16,6 +16,9 @@
     Checked: data,
     Text:    "测试",
     }
+#LineEdit
+    var text string
+    LineEdit{ Text: text, }
 #TextEdit
     var text string
     TextEdit{

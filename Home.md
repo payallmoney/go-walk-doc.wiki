@@ -16,3 +16,10 @@
     Checked: data,
     Text:    "测试",
     }
+#TextEdit
+    var text string
+    TextEdit{
+						ColumnSpan: 2,
+						MinSize:    Size{100, 50},
+						Text:       text,
+					},

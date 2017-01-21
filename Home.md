@@ -26,3 +26,10 @@
     MinSize:    Size{100, 50},
     Text:       text,
     },
+#Composite 组合类似panel的功能
+    Composite{
+    Layout: Grid{Columns: 2},
+    Children: []Widget{
+    Label{ Text: "Name:", },
+    },
+    }

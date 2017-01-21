@@ -10,3 +10,9 @@
     Value: &selected,
     Model: plugindirs,
     }
+#CheckBox
+    var data = false
+    CheckBox{
+    Checked: data,
+    Text:    "测试",
+    }

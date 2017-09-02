@@ -30,6 +30,7 @@
     TextEdit{
     ColumnSpan: 2,
     MinSize:    Size{100, 50},
+    MaxSize: Size{100, 50},
     Text:       text,
     },
 

@@ -11,22 +11,28 @@
     Model: plugindirs,
     }
 #CheckBox 多选框
+
     var data = false
     CheckBox{
     Checked: data,
     Text:    "测试",
     }
 #LineEdit 文本框
+
     var text string
     LineEdit{ Text: text, }
+
 #TextEdit 多行文本框
+
     var text string
     TextEdit{
     ColumnSpan: 2,
     MinSize:    Size{100, 50},
     Text:       text,
     },
+
 #Composite 组合类似panel的功能
+
     Composite{
     Layout: Grid{Columns: 2},
     Children: []Widget{
